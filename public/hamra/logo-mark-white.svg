@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <g stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="30" y1="14" x2="30" y2="42"/>
+    <line x1="17.9" y1="21" x2="42.1" y2="35"/>
+    <line x1="17.9" y1="35" x2="42.1" y2="21"/>
+    <polyline points="26.5,17.5 30,14 33.5,17.5"/>
+    <polyline points="26.5,38.5 30,42 33.5,38.5"/>
+    <polyline points="19.5,25 17.9,21 22.2,20"/>
+    <polyline points="37.8,36 42.1,35 40.5,31"/>
+    <polyline points="22.2,36 17.9,35 19.5,31"/>
+    <polyline points="40.5,25 42.1,21 37.8,20"/>
+  </g>
+  <path d="M 14 45 C 24 49, 38 48, 50 39" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 19 50 C 28 53, 39 52, 48 45" stroke="rgba(255,255,255,0.75)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

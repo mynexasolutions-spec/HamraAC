@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="29" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <!-- Outer blue cooling arc -->
+  <path d="M 14 25 A 20 20 0 0 1 48 18" stroke="#0C4A8A" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Outer red warm/airflow arc -->
+  <path d="M 50 38 A 20 20 0 0 1 16 46" stroke="#D11D22" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Snowflake center (left-top cool blue) -->
+  <g stroke="#0C4A8A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="30" y1="15" x2="30" y2="41"/>
+    <line x1="18.7" y1="21.5" x2="41.3" y2="34.5"/>
+    <line x1="18.7" y1="34.5" x2="41.3" y2="21.5"/>
+    <!-- Snowflake tips -->
+    <polyline points="26.5,18.5 30,15 33.5,18.5"/>
+    <polyline points="26.5,37.5 30,41 33.5,37.5"/>
+    <polyline points="20.5,25.5 18.7,21.5 23,20.5"/>
+    <polyline points="37,35.5 41.3,34.5 39.5,30.5"/>
+    <polyline points="23,35.5 18.7,34.5 20.5,30.5"/>
+    <polyline points="39.5,25.5 41.3,21.5 37,20.5"/>
+  </g>
+  <!-- Bottom red swoosh waves -->
+  <path d="M 16 43 C 25 46, 37 46, 49 38" stroke="#D11D22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 21 48 C 29 50, 39 49, 47 43" stroke="#D11D22" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
