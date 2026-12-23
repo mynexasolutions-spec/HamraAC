@@ -55,11 +55,108 @@ const GALLERY_DATA = [
     pos: 'center center',
   },
   {
-    src: '/microwave-repair-clean.jpg',
-    title: 'Oven & Home Appliance Repair',
-    category: 'Appliances',
-    desc: 'Component-level repair for ovens, refrigerators, and washing machines.',
+    src: '/ac-gas-charging.jpg',
+    title: 'R32 Refrigerant Charging & Leak Check',
+    category: 'Gas Refilling',
+    desc: 'Nitrogen pressure test, vacuum evacuation, and measured R32 refrigerant refilling.',
     pos: 'center center',
+  },
+  {
+    src: '/why-choose-ac.jpg',
+    title: 'Copper Piping & Flare Connection',
+    category: 'Gas Refilling',
+    desc: 'Leak-proof copper flare tightening and concealed piping line maintenance.',
+    pos: 'center center',
+  },
+  {
+    src: '/fridge-repair-clean.jpg',
+    title: 'Refrigerator Cooling & Compressor Care',
+    category: 'Appliances',
+    desc: 'Doorstep double-door and single-door refrigerator repair and thermostat servicing.',
+    pos: 'center center',
+  },
+  {
+    src: '/washer-repair-clean.jpg',
+    title: 'Washing Machine Drum & Motor Repair',
+    category: 'Appliances',
+    desc: 'Front-load and top-load washing machine drain, spin, and PCB diagnostics.',
+    pos: 'center center',
+  },
+  {
+    src: '/microwave-repair-clean.jpg',
+    title: 'Oven & Microwave Component Repair',
+    category: 'Appliances',
+    desc: 'Component-level repair for ovens, magnetrons, and heating coils.',
+    pos: 'center center',
+  },
+];
+
+const WORK_HIGHLIGHTS = [
+  {
+    icon: 'fa-solid fa-spray-can-sparkles',
+    title: 'Mess-Free Jet Wash',
+    desc: 'Waterproof catch bags protect your walls and furniture during high-pressure indoor coil cleaning.',
+  },
+  {
+    icon: 'fa-solid fa-gauge-high',
+    title: 'Accurate Pressure Testing',
+    desc: 'Manifold gauges and leak checks before every gas refill ensure lasting cooling performance.',
+  },
+  {
+    icon: 'fa-solid fa-screwdriver-wrench',
+    title: 'Level & Secure Mounting',
+    desc: 'Spirit-level wall alignment, vibration pads, and neat copper insulation on every installation.',
+  },
+  {
+    icon: 'fa-solid fa-circle-check',
+    title: 'Post-Service Verification',
+    desc: 'Airflow temperature, drainage slope, and electrical safety checked before completing every job.',
+  },
+];
+
+const WORKING_STEPS = [
+  {
+    icon: 'fa-regular fa-calendar-check',
+    title: 'Book a Service',
+    desc: 'Call or message on WhatsApp anytime',
+    isGreen: false,
+  },
+  {
+    icon: 'fa-regular fa-user',
+    title: 'Technician Visit',
+    desc: 'Prompt arrival at your doorstep',
+    isGreen: false,
+  },
+  {
+    icon: 'fa-solid fa-screwdriver-wrench',
+    title: 'Clean Execution',
+    desc: 'Proper tools & genuine spares',
+    isGreen: false,
+  },
+  {
+    icon: 'fa-solid fa-check',
+    title: 'Cooling Verified',
+    desc: 'Tested & backed by support',
+    isGreen: true,
+  },
+];
+
+const GALLERY_FAQS = [
+  {
+    q: 'Are all photos representative of services performed by Humra Airconditioner?',
+    a: 'Yes, we handle Split AC installation, high-pressure jet wash cleaning, outdoor condenser mounting, copper piping, R32/R410A/R22 gas refilling, and home appliance repair.',
+  },
+  {
+    q: 'Do you use waterproof jackets while jet-washing indoor Split ACs?',
+    a: 'Yes, our technicians use waterproof wash bags and protective covers so walls, beds, and floors stay completely dry and clean.',
+  },
+  {
+    q: 'Can I book an outdoor unit shifting or concealed copper piping inspection?',
+    a: 'Yes, we handle full AC uninstallation, shifting, re-installation, and building line copper piping across Chhatarpur Extension and nearby areas (110074).',
+  },
+  {
+    q: 'Do you service refrigerators, washing machines, and ovens as well?',
+    a: 'Yes, our technicians repair refrigerators, front/top-load washing machines, and microwave/OTG ovens at your doorstep.',
   },
 ];
 
@@ -90,7 +187,7 @@ export default function GalleryPage() {
               <h2>Recent Service Work</h2>
             </div>
             <p className="hamra-heading-sub">
-              Click any photo to view full size.
+              Filter by service type or click any photo to view full size.
             </p>
           </div>
 
@@ -119,7 +216,7 @@ export default function GalleryPage() {
             })}
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '18px' }}>
+          <div className="hamra-services-page-grid">
             {visibleItems.map((item) => (
               <div
                 key={item.title}
@@ -164,14 +261,119 @@ export default function GalleryPage() {
                   </span>
                 </div>
                 <div style={{ padding: '14px 16px' }}>
-                  <h3 style={{ margin: '0 0 4px', fontSize: '15.5px', fontWeight: 800, color: 'var(--hamra-navy)' }}>
+                  <h3 style={{ margin: '0 0 4px', fontSize: '16px', fontWeight: 800, color: 'var(--hamra-navy)' }}>
                     {item.title}
                   </h3>
-                  <p style={{ margin: 0, fontSize: '13px', color: 'var(--hamra-muted)', lineHeight: 1.45 }}>
+                  <p style={{ margin: 0, fontSize: '13.5px', color: 'var(--hamra-muted)', lineHeight: 1.45 }}>
                     {item.desc}
                   </p>
                 </div>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Work Quality Highlights */}
+      <section className="hamra-why-section" style={{ padding: '52px 0' }}>
+        <div className="container">
+          <div className="hamra-heading-ruled">
+            <div className="hamra-heading-line">
+              <h2>Quality In Every Visit</h2>
+            </div>
+            <p className="hamra-heading-sub">
+              Clean workmanship, accurate tools, and safety checks on every AC and appliance job.
+            </p>
+          </div>
+
+          <div className="hamra-services-page-grid">
+            {WORK_HIGHLIGHTS.map((hl) => (
+              <div
+                key={hl.title}
+                style={{
+                  background: '#ffffff',
+                  border: '1px solid #e1ebf5',
+                  borderRadius: '14px',
+                  padding: '22px',
+                  boxShadow: '0 6px 18px rgba(10, 36, 68, 0.04)',
+                }}
+              >
+                <div
+                  style={{
+                    width: '44px',
+                    height: '44px',
+                    borderRadius: '10px',
+                    background: '#eef5fc',
+                    color: 'var(--hamra-navy)',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontSize: '19px',
+                    marginBottom: '12px',
+                  }}
+                >
+                  <i className={hl.icon}></i>
+                </div>
+                <h3 style={{ margin: '0 0 8px', fontSize: '17.5px', fontWeight: 800, color: 'var(--hamra-navy)' }}>
+                  {hl.title}
+                </h3>
+                <p style={{ margin: 0, fontSize: '14px', color: 'var(--hamra-muted)', lineHeight: 1.55 }}>
+                  {hl.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Working Process */}
+      <section className="hamra-process-section">
+        <div className="container">
+          <div className="hamra-heading-ruled">
+            <div className="hamra-heading-line">
+              <h2>How We Work On-Site</h2>
+            </div>
+          </div>
+
+          <div className="hamra-process-grid">
+            {WORKING_STEPS.map((step, idx) => (
+              <div key={step.title} style={{ display: 'contents' }}>
+                <div className="hamra-process-card">
+                  <div className={`hamra-process-badge${step.isGreen ? ' is-green' : ''}`}>
+                    <i className={step.icon}></i>
+                  </div>
+                  <h3>{step.title}</h3>
+                  <p>{step.desc}</p>
+                </div>
+                {idx < WORKING_STEPS.length - 1 && (
+                  <div className="hamra-process-arrow" aria-hidden="true">
+                    <i className="fa-solid fa-arrow-right"></i>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Gallery FAQs */}
+      <section className="hamra-faq-section" style={{ padding: '54px 0' }}>
+        <div className="container">
+          <div className="hamra-heading-ruled">
+            <div className="hamra-heading-line">
+              <h2>Service &amp; Quality FAQs</h2>
+            </div>
+          </div>
+
+          <div style={{ maxWidth: '860px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '10px' }}>
+            {GALLERY_FAQS.map((item, idx) => (
+              <details key={item.q} className="hamra-faq-details" open={idx === 0}>
+                <summary>
+                  <span>{item.q}</span>
+                  <i className="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div className="hamra-faq-answer">{item.a}</div>
+              </details>
             ))}
           </div>
         </div>

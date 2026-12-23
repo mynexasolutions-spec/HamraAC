@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 
-const SITE_TITLE = "Hamra Airconditioner | AC Installation, Repair & Service in Chhatarpur Extension, New Delhi";
+const SITE_TITLE = "Humra Airconditioner | AC Installation, Repair & Service in Chhatarpur Extension, New Delhi";
 const SITE_DESCRIPTION = "Complete AC and home appliance services at your doorstep in Chhatarpur Extension, New Delhi (110074). Split AC, Window AC, Gas Refilling, Fridge, Washing Machine & Oven repair. Call 9810747428.";
 
 export const metadata = {
@@ -19,7 +19,7 @@ export const metadata = {
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   keywords: [
-    "Hamra Airconditioner",
+    "Humra Airconditioner",
     "AC service Chhatarpur Extension",
     "AC repair New Delhi 110074",
     "Split AC installation Chhatarpur",
@@ -29,11 +29,12 @@ export const metadata = {
   ],
   icons: {
     icon: [
-      { url: '/hamra/logo-mark.svg', type: 'image/svg+xml' },
-      { url: '/favicon.ico?v=6' },
+      { url: '/hamra/logo-mark.svg?v=7', type: 'image/svg+xml' },
+      { url: '/favicon.ico?v=7', sizes: 'any' },
     ],
+    shortcut: ['/favicon.ico?v=7'],
     apple: [
-      { url: '/apple-touch-icon.png?v=5', sizes: '180x180', type: 'image/png' },
+      { url: '/apple-touch-icon.png?v=7', sizes: '180x180', type: 'image/png' },
     ],
   },
   openGraph: {
@@ -47,7 +48,7 @@ export const metadata = {
         url: '/hamra/hero-ac-tech.jpg',
         width: 1200,
         height: 675,
-        alt: 'Hamra Airconditioner - AC Service & Repair Experts in New Delhi',
+        alt: 'Humra Airconditioner - AC Service & Repair Experts in New Delhi',
       },
     ],
   },

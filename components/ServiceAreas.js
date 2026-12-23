@@ -58,7 +58,7 @@ export default function ServiceAreas() {
           </div>
           <h2>Our <span style={{ color: 'var(--hamra-red)' }}>Service Areas</span> in New Delhi</h2>
           <p>
-            Based at <strong>{SITE_CONFIG.address}</strong>, Hamra Airconditioner serves homes, offices and commercial spaces across Chhatarpur Extension and nearby localities.
+            Based at <strong>{SITE_CONFIG.address}</strong>, Humra Airconditioner serves homes, offices and commercial spaces across Chhatarpur Extension and nearby localities.
           </p>
         </div>
 

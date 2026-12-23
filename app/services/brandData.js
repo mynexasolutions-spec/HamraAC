@@ -675,7 +675,7 @@ export function getRelatedBrands(slug) {
     .map(key => brandDetails[key]);
 }
 
-export const SITE_URL = 'https://hamra-airconditioner.vercel.app';
+export const SITE_URL = 'https://humra-airconditioner.vercel.app';
 
 // New Delhi localities we serve - kept in sync with components/ServiceAreas.js
 export const SERVICE_LOCALITIES = [
@@ -690,8 +690,8 @@ export function getBrandSeo(brand) {
   const isMulti = brand.slug === 'other-brands';
   const name = isMulti ? 'Carrier, Panasonic, Lloyd' : brand.brand;
   const title = isMulti
-    ? 'Carrier, Panasonic, Lloyd AC Service in New Delhi | Hamra Airconditioner'
-    : `${brand.brand} AC Service & Repair in New Delhi | Hamra Airconditioner`;
+    ? 'Carrier, Panasonic, Lloyd AC Service in New Delhi | Humra Airconditioner'
+    : `${brand.brand} AC Service & Repair in New Delhi | Humra Airconditioner`;
   const description = `${name} AC service & repair in New Delhi - Chhatarpur Extension, Chhatarpur, Sultanpur, Mehrauli & more. Free visit, 60-min arrival, 90-day warranty. Call 9810747428.`;
   const keywords = [
     `${name} AC service New Delhi`,

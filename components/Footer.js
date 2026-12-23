@@ -10,7 +10,7 @@ export default function Footer() {
         {/* Column 1: Brand */}
         <div className="hamra-footer-brand">
           <Link href="/" className="hamra-footer-logo">
-            <img src="/hamra/logo-mark-white.svg" alt="Hamra Airconditioner" className="hamra-footer-mark" />
+            <img src="/hamra/logo-mark-white.svg" alt="Humra Airconditioner" className="hamra-footer-mark" />
             <div className="hamra-footer-wordmark">
               <span>{SITE_CONFIG.brandFirst}</span>
               <span>{SITE_CONFIG.brandSecond}</span>
