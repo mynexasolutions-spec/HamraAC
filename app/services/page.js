@@ -128,6 +128,16 @@ const COMMON_PROBLEMS = [
     title: 'Power / MCB Tripping',
     desc: 'Safe inspection of compressor terminals, burnt wiring, contactor relays, and voltage protection to prevent frequent trips.',
   },
+  {
+    icon: 'fa-solid fa-wind',
+    title: 'Bad Odor & Mold Buildup',
+    desc: 'Deep foam jet sanitization of evaporator fins and blower wheel to remove dust, bacteria, and musty smells.',
+  },
+  {
+    icon: 'fa-solid fa-fan',
+    title: 'Low Airflow & Swing Flap Fault',
+    desc: 'Blower motor repair, air filter replacement, and swing louver motor fixes for smooth, even room cooling.',
+  },
 ];
 
 const SPECIALIST_SERVICES = [
@@ -324,7 +334,7 @@ export default function Services() {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '18px' }}>
+          <div className="hamra-services-page-grid">
             {COMMON_PROBLEMS.map((prob) => (
               <div
                 key={prob.title}
