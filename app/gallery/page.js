@@ -143,7 +143,7 @@ const WORKING_STEPS = [
 
 const GALLERY_FAQS = [
   {
-    q: 'Are all photos representative of services performed by Humra Airconditioner?',
+    q: 'Are all photos representative of services performed by Hamra Airconditioner?',
     a: 'Yes, we handle Split AC installation, high-pressure jet wash cleaning, outdoor condenser mounting, copper piping, R32/R410A/R22 gas refilling, and home appliance repair.',
   },
   {

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Humra Airconditioner - Clean Modern HVAC & Appliance Service Design System
+   Hamra Airconditioner - Clean Modern HVAC & Appliance Service Design System
    ========================================================================== */
 
 :root {
@@ -19,11 +19,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
   background-color: #f4f8fc;
   color: var(--hamra-text);
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 /* Site-wide container with ~5.8% desktop side padding (~112px on 1920px screens) */
@@ -337,6 +340,9 @@ body {
 }
 
 @media (max-width: 980px) {
+  .hamra-header-inner {
+    gap: 12px;
+  }
   .hamra-header-right {
     display: none;
   }
@@ -350,6 +356,38 @@ body {
   .hamra-logo-navy,
   .hamra-logo-red {
     font-size: 18px;
+  }
+}
+
+@media (max-width: 430px) {
+  .hamra-header-inner {
+    gap: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .hamra-logo {
+    gap: 7px;
+  }
+  .hamra-logo-mark {
+    width: 34px;
+    height: 34px;
+  }
+  .hamra-logo-navy,
+  .hamra-logo-red {
+    font-size: 15.5px;
+  }
+  .hamra-mobile-controls {
+    gap: 7px;
+  }
+  .hamra-phone-pill-sm {
+    padding: 6px 9px;
+    font-size: 11.5px;
+    gap: 5px;
+  }
+  .hamra-mobile-toggle {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
   }
 }
 
@@ -660,36 +698,101 @@ body {
 }
 
 @media (max-width: 768px) {
+  .hamra-hero-wrap {
+    padding-bottom: 24px;
+  }
   .hamra-hero {
     min-height: auto;
     flex-direction: column;
+    align-items: stretch;
   }
   .hamra-hero-bg {
     position: relative;
     width: 100%;
-    height: 230px;
-    background-position: 82% top;
+    height: clamp(220px, 54vw, 320px);
+    background-position: 78% top;
     order: 2;
   }
   .hamra-hero-overlay {
     display: none;
   }
   .hamra-hero-content {
-    padding: 28px 0 24px;
+    padding: 24px 0 20px;
     max-width: 100%;
     order: 1;
+  }
+  .hamra-hero-pill {
+    font-size: 12.5px;
+    padding: 4px 12px;
   }
   .hamra-hero-title {
     font-size: 38px;
   }
+  .hamra-hero-tagline {
+    font-size: 16px;
+  }
+  .hamra-hero-desc {
+    font-size: 15px;
+    margin-bottom: 18px;
+  }
+  .hamra-hero-ctas {
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .hamra-hero-ctas .hamra-btn-red,
+  .hamra-hero-ctas .hamra-btn-outline {
+    font-size: 14.5px;
+    padding: 11px 18px;
+  }
+  .hamra-hero-trust {
+    gap: 12px 18px;
+  }
+  .hamra-trust-badge {
+    font-size: 12px;
+  }
   .hamra-cat-bar-container {
     margin-top: 14px;
   }
+  .hamra-cat-item {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+  .hamra-cat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 17px;
+  }
+  .hamra-cat-text strong {
+    font-size: 14.5px;
+  }
+  .hamra-cat-text span {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
   .hamra-cat-bar {
     grid-template-columns: 1fr;
   }
+  .hamra-cat-item {
+    border-right: none;
+  }
   .hamra-cat-item:last-child {
     grid-column: span 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .hamra-hero-title {
+    font-size: 33px;
+  }
+  .hamra-hero-ctas {
+    flex-direction: column;
+  }
+  .hamra-hero-ctas .hamra-btn-red,
+  .hamra-hero-ctas .hamra-btn-outline {
+    width: 100%;
+    justify-content: center;
   }
 }
 
@@ -951,6 +1054,15 @@ body {
 @media (max-width: 600px) {
   .hamra-why-cards {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .hamra-why-card:last-child {
+    grid-column: span 2;
+  }
+  .hamra-why-intro h2 {
+    font-size: 25px;
+  }
+  .hamra-why-intro p {
+    font-size: 14.5px;
   }
 }
 
@@ -1240,6 +1352,27 @@ body {
     border-bottom: 1px solid #e6eef7;
     padding-right: 0;
     padding-bottom: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hamra-area-card {
+    padding: 18px 16px;
+  }
+  .hamra-area-lead h3 {
+    font-size: 20px;
+  }
+  .hamra-area-lead p {
+    font-size: 14px;
+  }
+  .hamra-area-item {
+    font-size: 14.5px;
+  }
+  .hamra-area-pinbox strong {
+    font-size: 18px;
+  }
+  .hamra-area-pinbox span {
+    font-size: 17px;
   }
 }
 
@@ -1576,6 +1709,36 @@ body {
   }
 }
 
+@media (max-width: 600px) {
+  .hamra-cta-banner {
+    padding: 22px 18px;
+    gap: 16px;
+  }
+  .hamra-cta-left {
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .hamra-cta-icon {
+    font-size: 30px;
+    margin-top: 2px;
+  }
+  .hamra-cta-left h2 {
+    font-size: 21px;
+    line-height: 1.2;
+  }
+  .hamra-cta-left p {
+    font-size: 13.5px;
+  }
+  .hamra-cta-action {
+    width: 100%;
+  }
+  .hamra-cta-action .hamra-btn-red,
+  .hamra-cta-action .hamra-btn-outline {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
 /* ==========================================================================
    FOOTER
    ========================================================================== */
@@ -1658,6 +1821,11 @@ body {
   gap: 9px;
 }
 
+.hamra-footer-contact a,
+.hamra-footer-contact span {
+  overflow-wrap: anywhere;
+}
+
 .hamra-footer-contact i {
   margin-top: 3px;
   font-size: 13px;
@@ -1711,8 +1879,12 @@ body {
 }
 
 @media (max-width: 580px) {
+  .hamra-footer {
+    padding-top: 36px;
+  }
   .hamra-footer-grid {
     grid-template-columns: 1fr;
+    gap: 22px;
   }
 }
 
@@ -1736,8 +1908,9 @@ body {
   border-radius: 16px;
   max-width: 540px;
   width: 100%;
+  max-height: 92vh;
+  overflow-y: auto;
   box-shadow: 0 24px 60px rgba(7, 27, 54, 0.28);
-  overflow: hidden;
 }
 
 .hamra-modal-header {
@@ -1854,8 +2027,80 @@ body {
 }
 
 @media (max-width: 560px) {
+  .hamra-modal-backdrop {
+    padding: 12px;
+  }
+  .hamra-modal-header {
+    padding: 16px 18px;
+  }
+  .hamra-modal-form {
+    padding: 16px 18px;
+  }
   .hamra-modal-grid {
     grid-template-columns: 1fr;
+  }
+  .hamra-modal-actions {
+    flex-direction: column;
+  }
+  .hamra-modal-actions > * {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   MOBILE & TABLET SUBPAGE RESPONSIVE REFINEMENTS
+   ========================================================================== */
+.contact-detail-item p,
+.contact-detail-item a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 960px) {
+  .contact-page-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-banner {
+    padding: 40px 0 !important;
+  }
+  .page-banner h1 {
+    font-size: 28px !important;
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+  .page-banner p {
+    font-size: 14.5px !important;
+    line-height: 1.5;
+  }
+  .section-padding {
+    padding: 46px 0;
+  }
+  .contact-banner-form,
+  .contact-info-card {
+    padding: 22px 18px !important;
+  }
+  .hamra-about-photo img {
+    height: 220px;
+  }
+  .hamra-about-body h2 {
+    font-size: 24px;
+  }
+  .hamra-testimonial-card {
+    padding: 16px;
+  }
+  .hamra-testimonial-card p {
+    font-size: 15px;
+  }
+  .hamra-faq-right h2 {
+    font-size: 22px;
+  }
+  .hamra-faq-trigger,
+  .hamra-faq-details summary {
+    font-size: 14px;
+    padding: 12px 14px;
   }
 }
 

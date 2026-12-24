@@ -4,7 +4,7 @@ import { pageMetadata } from '@/lib/seo';
 import { SITE_CONFIG, getWhatsAppUrl } from '@/lib/siteConfig';
 
 export const metadata = pageMetadata({
-  title: 'AC Service Areas in Chhatarpur Extension, New Delhi (110074) | Humra Airconditioner',
+  title: 'AC Service Areas in Chhatarpur Extension, New Delhi (110074) | Hamra Airconditioner',
   description: 'Doorstep AC repair & servicing in Chhatarpur Extension, Chhatarpur, Sultanpur, Mehrauli, Andheria Mod and nearby areas (110074). Call 9810747428.',
   path: '/service-areas',
 });

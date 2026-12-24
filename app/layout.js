@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 
-const SITE_TITLE = "Humra Airconditioner | AC Installation, Repair & Service in Chhatarpur Extension, New Delhi";
+const SITE_TITLE = "Hamra Airconditioner | AC Installation, Repair & Service in Chhatarpur Extension, New Delhi";
 const SITE_DESCRIPTION = "Complete AC and home appliance services at your doorstep in Chhatarpur Extension, New Delhi (110074). Split AC, Window AC, Gas Refilling, Fridge, Washing Machine & Oven repair. Call 9810747428.";
 
 export const metadata = {
@@ -19,7 +19,7 @@ export const metadata = {
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   keywords: [
-    "Humra Airconditioner",
+    "Hamra Airconditioner",
     "AC service Chhatarpur Extension",
     "AC repair New Delhi 110074",
     "Split AC installation Chhatarpur",
@@ -48,7 +48,7 @@ export const metadata = {
         url: '/hamra/hero-ac-tech.jpg',
         width: 1200,
         height: 675,
-        alt: 'Humra Airconditioner - AC Service & Repair Experts in New Delhi',
+        alt: 'Hamra Airconditioner - AC Service & Repair Experts in New Delhi',
       },
     ],
   },

@@ -42,7 +42,7 @@ export async function generateMetadata({ params }) {
 
   if (!brand) {
     return {
-      title: 'AC Service & Repair Center in New Delhi | Humra Airconditioner',
+      title: 'AC Service & Repair Center in New Delhi | Hamra Airconditioner',
       description: 'Expert air conditioner servicing, repair, jet cleaning and gas refilling across New Delhi.',
     };
   }
@@ -58,11 +58,11 @@ export async function generateMetadata({ params }) {
     openGraph: {
       type: 'website',
       url: seo.path,
-      siteName: 'Humra Airconditioner',
+      siteName: 'Hamra Airconditioner',
       locale: 'en_IN',
       title: seo.title,
       description: seo.description,
-      images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: `${seo.name} AC Service in New Delhi - Humra Airconditioner` }],
+      images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: `${seo.name} AC Service in New Delhi - Hamra Airconditioner` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -118,7 +118,7 @@ export default async function BrandServicePage({ params }) {
       },
       provider: {
         '@type': 'HomeAndConstructionBusiness',
-        name: 'Humra Airconditioner',
+        name: 'Hamra Airconditioner',
         url: SITE_URL,
         telephone: '+919810747428',
         address: {

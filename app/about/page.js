@@ -3,8 +3,8 @@ import { pageMetadata } from '@/lib/seo';
 import { SITE_CONFIG, getWhatsAppUrl } from '@/lib/siteConfig';
 
 export const metadata = pageMetadata({
-  title: 'About Humra Airconditioner | AC & Appliance Service in Chhatarpur Extension, New Delhi',
-  description: 'Humra Airconditioner (Mohd. Arbaz) provides AC installation, repair, servicing, gas refilling, copper piping and appliance repair in Chhatarpur Extension, New Delhi (110074). Call 9810747428.',
+  title: 'About Hamra Airconditioner | AC & Appliance Service in Chhatarpur Extension, New Delhi',
+  description: 'Hamra Airconditioner (Mohd. Arbaz) provides AC installation, repair, servicing, gas refilling, copper piping and appliance repair in Chhatarpur Extension, New Delhi (110074). Call 9810747428.',
   path: '/about',
 });
 
@@ -99,11 +99,11 @@ const BRAND_LIST = [
 
 const ABOUT_FAQS = [
   {
-    q: 'Where is Humra Airconditioner located?',
+    q: 'Where is Hamra Airconditioner located?',
     a: 'We are located at House Number F/74, Near Badi Masjid, Chhatarpur Extension, New Delhi - 110074, serving Chhatarpur, Sultanpur, Mehrauli, Andheria Mod, and nearby South Delhi localities.',
   },
   {
-    q: 'Who leads the technical team at Humra Airconditioner?',
+    q: 'Who leads the technical team at Hamra Airconditioner?',
     a: 'Our local service operations are led by Mohd. Arbaz (9810747428 / 8279753726), focusing on prompt response, honest pricing, and dependable repair quality.',
   },
   {
@@ -131,7 +131,7 @@ export default function About() {
         <div className="container">
           <div className="hamra-about-grid">
             <div className="hamra-about-photo">
-              <img src="/hamra/about-outdoor-unit.jpg" alt="Humra Airconditioner outdoor AC servicing" />
+              <img src="/hamra/about-outdoor-unit.jpg" alt="Hamra Airconditioner outdoor AC servicing" />
             </div>
             <div className="hamra-about-body">
               <span className="hamra-about-pill">About Us</span>
@@ -339,7 +339,7 @@ export default function About() {
         <div className="container">
           <div className="hamra-heading-ruled">
             <div className="hamra-heading-line">
-              <h2>About Humra Airconditioner FAQs</h2>
+              <h2>About Hamra Airconditioner FAQs</h2>
             </div>
           </div>
 

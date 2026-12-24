@@ -49,7 +49,7 @@ export default function Header() {
         <Link href="/" className="hamra-logo" onClick={() => setMenuOpen(false)}>
           <img
             src="/hamra/logo-mark.svg"
-            alt="Humra Airconditioner"
+            alt="Hamra Airconditioner"
             className="hamra-logo-mark"
           />
           <span className="hamra-logo-text">

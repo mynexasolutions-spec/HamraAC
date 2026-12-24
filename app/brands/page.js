@@ -3,7 +3,7 @@ import { pageMetadata } from '@/lib/seo';
 import { SITE_CONFIG, getWhatsAppUrl } from '@/lib/siteConfig';
 
 export const metadata = pageMetadata({
-  title: 'AC Brands We Service | O General, Voltas, LG, Daikin - Humra Airconditioner',
+  title: 'AC Brands We Service | O General, Voltas, LG, Daikin - Hamra Airconditioner',
   description: 'Multi-brand AC installation, repair, jet cleaning and gas refilling for O General, Voltas, LG, Daikin, Hitachi, Samsung, Blue Star, Carrier, Lloyd & Panasonic in Chhatarpur Extension, New Delhi (110074).',
   path: '/brands',
 });

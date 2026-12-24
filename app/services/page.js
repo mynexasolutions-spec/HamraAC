@@ -5,7 +5,7 @@ import { brandDetails, SITE_URL } from './brandData';
 import { SITE_CONFIG, getWhatsAppUrl } from '@/lib/siteConfig';
 
 export const metadata = pageMetadata({
-  title: 'Our Services | AC Installation, Repair, Gas Refilling & Appliance Service - Humra Airconditioner',
+  title: 'Our Services | AC Installation, Repair, Gas Refilling & Appliance Service - Hamra Airconditioner',
   description: 'Split AC, Window AC, Inverter AC, Building Line Copper Piping, VRV & 3-Phase AC, Refrigerator, Washing Machine & Oven repair in Chhatarpur Extension, New Delhi (110074). Call 9810747428.',
   path: '/services',
 });
@@ -18,7 +18,7 @@ const servicesSchema = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Services offered by Humra Airconditioner in New Delhi',
+    name: 'Services offered by Hamra Airconditioner in New Delhi',
     itemListElement: Object.values(brandDetails).map((brand, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -35,7 +35,7 @@ const CORE_SERVICES = [
     image: '/hamra/service-split-ac.jpg',
     desc: 'Complete Split AC wall mounting, uninstallation, cooling repair, water leak fix, and high-pressure jet cleaning.',
     points: ['Indoor & outdoor bracket mounting', 'Water leakage & drain pipe cleaning', 'Compressor, capacitor & PCB repair'],
-    waText: 'Hello Humra Airconditioner, I need Split AC Installation or Repair.',
+    waText: 'Hello Hamra Airconditioner, I need Split AC Installation or Repair.',
   },
   {
     title: 'Window AC',
@@ -43,7 +43,7 @@ const CORE_SERVICES = [
     image: '/hamra/service-window-ac.jpg',
     desc: 'Doorstep Window AC fitting, servicing, blower & fan motor repair, thermostat check, and noise reduction.',
     points: ['Wooden/metal frame fitting & sealing', 'Blower wheel & condenser jet wash', 'Thermostat & fan motor replacement'],
-    waText: 'Hello Humra Airconditioner, I need Window AC Installation or Repair.',
+    waText: 'Hello Hamra Airconditioner, I need Window AC Installation or Repair.',
   },
   {
     title: 'Inverter & Full Split AC Service',
@@ -51,7 +51,7 @@ const CORE_SERVICES = [
     image: '/hamra/service-inverter-ac.jpg',
     desc: 'Foam jet pump cleaning, nitrogen leak check, pure refrigerant gas refilling, and inverter PCB troubleshooting.',
     points: ['High-pressure jet pump foam wash', 'R32 / R410A / R22 gas refilling', 'Inverter error code & sensor repair'],
-    waText: 'Hello Humra Airconditioner, I need Inverter & Full Split AC Service.',
+    waText: 'Hello Hamra Airconditioner, I need Inverter & Full Split AC Service.',
   },
   {
     title: 'Refrigerator',
@@ -59,7 +59,7 @@ const CORE_SERVICES = [
     image: '/hamra/service-fridge.jpg',
     desc: 'Single-door, double-door, and side-by-side fridge cooling repair, gas charging, compressor, and thermostat service.',
     points: ['Cooling failure & freezer frost fixes', 'Door gasket, relay & thermostat care', 'Compressor & refrigerant refilling'],
-    waText: 'Hello Humra Airconditioner, I need Refrigerator Repair & Service.',
+    waText: 'Hello Hamra Airconditioner, I need Refrigerator Repair & Service.',
   },
   {
     title: 'Washing Machine',
@@ -67,7 +67,7 @@ const CORE_SERVICES = [
     image: '/hamra/service-washer.jpg',
     desc: 'Front-load, top-load, and semi-automatic washing machine spin, drain, motor, and PCB repair at your doorstep.',
     points: ['Spinning, drain pump & water inlet fix', 'Drum bearing & vibration repair', 'Control panel & PCB troubleshooting'],
-    waText: 'Hello Humra Airconditioner, I need Washing Machine Repair & Service.',
+    waText: 'Hello Hamra Airconditioner, I need Washing Machine Repair & Service.',
   },
   {
     title: 'Oven',
@@ -75,7 +75,7 @@ const CORE_SERVICES = [
     image: '/hamra/service-oven.jpg',
     desc: 'Microwave and OTG oven heating coil, magnetron, touch panel, and power board repairs with genuine parts.',
     points: ['No-heating & magnetron replacement', 'Touchpad, relay & fuse repair', 'Turntable motor & door switch fix'],
-    waText: 'Hello Humra Airconditioner, I need Oven Repair & Service.',
+    waText: 'Hello Hamra Airconditioner, I need Oven Repair & Service.',
   },
   {
     title: 'AC Gas Refilling',
@@ -84,7 +84,7 @@ const CORE_SERVICES = [
     cover: true,
     desc: 'Nitrogen leak pressure check, copper brazing, vacuuming, and pure R32 / R410A / R22 refrigerant refilling.',
     points: ['Nitrogen leak detection & sealing', 'Two-stage vacuuming before refill', 'Pure R32, R410A & R22 gas top-up'],
-    waText: 'Hello Humra Airconditioner, I need AC Gas Refilling Service.',
+    waText: 'Hello Hamra Airconditioner, I need AC Gas Refilling Service.',
   },
   {
     title: 'Copper Piping & VRV AC',
@@ -93,7 +93,7 @@ const CORE_SERVICES = [
     cover: true,
     desc: 'Concealed building line copper piping, flare connections, VRV/VRF servicing, and 3-Phase AC repairs.',
     points: ['Concealed building line copper piping', '3-Phase & commercial cassette AC care', 'Pressure testing & full insulation'],
-    waText: 'Hello Humra Airconditioner, I need Copper Piping or VRV / 3-Phase AC Service.',
+    waText: 'Hello Hamra Airconditioner, I need Copper Piping or VRV / 3-Phase AC Service.',
   },
 ];
 
@@ -200,7 +200,7 @@ const SERVICE_BRANDS = [
 const SERVICE_FAQS = [
   {
     q: 'Do you provide doorstep service for both ACs and home appliances?',
-    a: 'Yes, Humra Airconditioner provides doorstep installation, repair, and servicing for Split AC, Window AC, Inverter AC, Refrigerators, Washing Machines, and Ovens across Chhatarpur Extension and nearby areas (110074).',
+    a: 'Yes, Hamra Airconditioner provides doorstep installation, repair, and servicing for Split AC, Window AC, Inverter AC, Refrigerators, Washing Machines, and Ovens across Chhatarpur Extension and nearby areas (110074).',
   },
   {
     q: 'How long does AC servicing or installation usually take?',

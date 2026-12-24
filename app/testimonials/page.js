@@ -3,8 +3,8 @@ import { pageMetadata } from '@/lib/seo';
 import { SITE_CONFIG, getWhatsAppUrl } from '@/lib/siteConfig';
 
 export const metadata = pageMetadata({
-  title: 'Customer Testimonials | Humra Airconditioner Chhatarpur Extension, New Delhi',
-  description: 'Read verified customer reviews for Humra Airconditioner in Chhatarpur Extension, Chhatarpur, Sultanpur, Mehrauli and Andheria Mod, New Delhi (110074).',
+  title: 'Customer Testimonials | Hamra Airconditioner Chhatarpur Extension, New Delhi',
+  description: 'Read verified customer reviews for Hamra Airconditioner in Chhatarpur Extension, Chhatarpur, Sultanpur, Mehrauli and Andheria Mod, New Delhi (110074).',
   path: '/testimonials',
 });
 
@@ -211,7 +211,7 @@ export default function TestimonialsPage() {
                   </div>
                 </div>
                 <p style={{ marginBottom: '12px' }}>{review.quote}</p>
-                <div style={{ fontSize: '12.5px', fontWeight: 700, color: 'var(--hamra-navy)', borderTop: '1px solid #eef3f9', paddingTop: '10px', display: 'flex', justifyContent: 'space-between', gap: '8px' }}>
+                <div style={{ fontSize: '12.5px', fontWeight: 700, color: 'var(--hamra-navy)', borderTop: '1px solid #eef3f9', paddingTop: '10px', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '6px 10px' }}>
                   <span>{review.service}</span>
                   <span style={{ color: 'var(--hamra-red)' }}>{review.area}</span>
                 </div>

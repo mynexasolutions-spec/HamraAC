@@ -122,7 +122,7 @@ const BRAND_CARDS = [
 const GALLERY_ITEMS = [
   {
     src: '/hamra/hero-ac-tech.jpg?v=2',
-    alt: 'Humra Airconditioner technician servicing Split AC',
+    alt: 'Hamra Airconditioner technician servicing Split AC',
     caption: 'Doorstep Split AC Servicing & Inspection',
     pos: '88% 20%',
   },
@@ -289,7 +289,7 @@ export default function Home() {
             <div className="hamra-about-photo">
               <img
                 src="/hamra/about-outdoor-unit.jpg"
-                alt="Outdoor AC condenser unit serviced by Humra Airconditioner"
+                alt="Outdoor AC condenser unit serviced by Hamra Airconditioner"
               />
             </div>
 
@@ -297,7 +297,7 @@ export default function Home() {
               <span className="hamra-about-pill">About Us</span>
               <h2>Your Local AC Service Expert</h2>
               <p>
-                Humra Airconditioner provides professional AC installation, repair, servicing and maintenance for homes, offices and commercial spaces in Chhatarpur Extension, New Delhi. We focus on quick service, quality work and complete customer satisfaction.
+                Hamra Airconditioner provides professional AC installation, repair, servicing and maintenance for homes, offices and commercial spaces in Chhatarpur Extension, New Delhi. We focus on quick service, quality work and complete customer satisfaction.
               </p>
 
               <div className="hamra-about-pillars">
@@ -357,7 +357,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Choose Humra Airconditioner? */}
+      {/* Why Choose Hamra Airconditioner? */}
       <section className="hamra-why-section">
         <div className="container">
           <div className="hamra-why-layout">

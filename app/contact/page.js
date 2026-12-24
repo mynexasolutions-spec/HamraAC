@@ -232,7 +232,7 @@ export default function Contact() {
 
               <div className="map-container">
                 <iframe
-                  title="Humra Airconditioner Chhatarpur Extension New Delhi Location"
+                  title="Hamra Airconditioner Chhatarpur Extension New Delhi Location"
                   src="https://www.google.com/maps?q=Chhatarpur+Extension,+New+Delhi,+110074&output=embed"
                   allowFullScreen=""
                   loading="lazy"
